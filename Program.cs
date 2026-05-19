@@ -15,4 +15,5 @@ while (numero>0){
     numero = numero/10;
 }
 
-Console.WriteLine("El número invertido es "+invertido);
+Console.WriteLine("El número que usted ingresó invertido es "+invertido);
+
