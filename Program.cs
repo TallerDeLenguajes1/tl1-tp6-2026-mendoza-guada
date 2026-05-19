@@ -1,11 +1,18 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+using System.Timers;
 
-int a;
-int b;
+//Console.WriteLine("Hello, World!");//
 
-a=10;
-b=a;
+Console.WriteLine("INVERTIR LAS CIFRAS DE UN NUMERO");
+int numero, invertido = 0;
+Console.WriteLine("Ingrese un número: ");
+numero = int.Parse(Console.ReadLine());
+Console.WriteLine("El número ingresado es "+numero);
 
-Console.WriteLine("Valor de a: "+a);
-Console.WriteLine("Valor de b: "+b);
+while (numero>0){
+    int cifra = numero%10;
+    invertido = invertido *10 + cifra ;
+    numero = numero/10;
+}
+
+Console.WriteLine("El número invertido es "+invertido);
